@@ -1,0 +1,8 @@
+# Versions used to produce the committed results (Python 3.12). The estimates and the trained
+# network change in the last digits with other versions of these libraries; see README.
+numpy==2.5.*
+pandas==2.2.*
+scipy==1.18.*
+statsmodels==0.15.*
+matplotlib==3.11.*
+torch==2.15.*
